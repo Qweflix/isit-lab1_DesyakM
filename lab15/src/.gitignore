@@ -1,4 +1,0 @@
-.env
-.env.*
-storage/reports/*
-!storage/reports/.gitkeep
